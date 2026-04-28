@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps — создайте то, о чём желаете</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <img src="img/logo.png" alt="logo" class="logo animate__animated animate__fadeInDown" id="mainLogo" />
+            <div class="wrapper">
+                <div class="offer animate__animated animate__fadeInLeft">
+                    <h1 class="title ">С помощью нас вы сможете создать то, о чем</h1>
+                    <span class="title__span">желаете!</span>
+                    <p class="offer__text">
+                        Наши возможности — опыт позволяет Вам достичь огромного успеха. 
+                        Мы верим в вас! И знаем это на все 100%. Вы не остановитесь!
+                    </p>
+                    <a href="#" class="btn" id="learnMoreBtn">Узнать больше...</a>
+                </div>
+                <img src="img/header-img.png" alt="picture" class=" desktop" />
+            </div>
+        </div>
+    </header>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title" id="featuresTitle">Что Вам необходимо?</h2>
+            <div class="features-row">
+                <button type="button" class="feature-item">
+                    <img src="img/f3.png" alt="picture" class="feature-picture" />
+                    <h3>Первый блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </button>
+                <button type="button" class="feature-item">
+                    <img src="img/f4.png" alt="picture" class="feature-picture" />
+                    <h3>Второй блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </button>
+                <button type="button" class="feature-item">
+                    <img src="img/f5.png" alt="picture" class="feature-picture" />
+                    <h3>Третий блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- форма заказа -->
+    <section class="form-section" id="orderSection">
+        <div class="container">
+            <h2 class="section-title">Форма заказа</h2>
+            <form id="orderForm">
+                <!-- Имя, Фамилия -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="firstName" placeholder="Имя (только буквы)">
+                        <div class="error-message" id="firstNameMsg"></div>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="lastName" placeholder="Фамилия (только буквы)">
+                        <div class="error-message" id="lastNameMsg"></div>
+                    </div>
+                </div>
+                <!-- Отчество -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="middleName" placeholder="Отчество (только буквы)">
+                        <div class="error-message" id="middleNameMsg"></div>
+                    </div>
+                </div>
+                <!-- Телефон -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="phone" placeholder="+79991234567">
+                        <div class="error-message" id="phoneMsg"></div>
+                    </div>
+                </div>
+                <!-- Адрес отправления -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="address" placeholder="Адрес отправления">
+                        <div class="error-message" id="addressMsg"></div>
+                    </div>
+                </div>
+                <!-- Количество  -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="number" id="passengers" min="0" max="5" placeholder="количество">
+                        <div class="error-message" id="passengersMsg"></div>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-form">Заказать</button>
+            </form>
+            <!-- Блок для вывода результата -->
+            <div id="orderResult" class="order-result"></div>
+        </div>
+    </section>
+
+    <!-- форма обратного звонка -->
+    <section class="form-section" id="callbackSection">
+        <div class="container">
+            <h2 class="section-title">Форма заказа обратного звонка</h2>
+            <form id="callbackForm">
+                <div class="form-row2">
+                    <div class="form-group2">
+                        <input type="text" placeholder="Имя" required>
+                    </div>
+                    <div class="form-group2">
+                        <input type="text" placeholder="Отчество" required>
+                    </div>
+                </div>
+                <div class="form-row2">
+                    <div class="form-group2">
+                        <input type="tel" placeholder="Телефон">
+                    </div>
+                    <div class="form-group2">
+                        <input type="text" placeholder="Какая тема Вас интересует?">
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-submit">Отправить вопрос</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© Все права защищены сайт заказчика</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
